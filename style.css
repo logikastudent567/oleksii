@@ -1,0 +1,120 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav{
+    text-align: center;
+}
+
+.nav-link{
+    text-decoration: none;
+    background-color: darkgreen;
+    color: white;
+    font-size: 24px;
+    display: inline-block;
+    width: 70px;
+    border-radius: 7px;
+    padding: 5px 20px;
+}
+
+main {
+    text-align:center; 
+}
+
+.menu{    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;  
+}
+
+.item{
+    display: flex;
+    gap: 50px;
+    margin: 35px;
+}
+
+.item img{
+    width: 370px;
+    height: 300px;
+    box-shadow: 0px 1px 10px 5px grey;
+}
+
+.item-text{
+    width: 300px;
+}
+
+.item-text h2{
+    margin-top: 0;
+}
+
+.item-text p{
+    font-size: 22px;
+}
+
+.price{
+    font-weight: 600;
+}
+
+.button{
+    background-color: darkgreen;
+    color: white;
+    padding: 7px 0;
+    border-radius: 5px;
+}
+
+.button:hover{
+    font-weight: 600;
+    cursor: pointer;
+    text-shadow: 0 0 1px white;
+}
+
+h2{
+    text-align:center;
+}
+
+.sales{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sale{
+    margin: 25px;
+}
+
+.sale p{
+    font-size: 20px;
+}
+
+.sale img{
+    border-radius: 40%;
+}
+
+.time{
+    background-color:antiquewhite;
+    padding: 5px;
+}
+
+.time p{
+    font-size: 22px;
+}
+
+footer{
+    padding: 25px;
+    background-color: green;
+    color: white;
+    text-align: center;
+}
